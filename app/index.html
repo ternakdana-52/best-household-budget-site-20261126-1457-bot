@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RumahKas — Household Budget</title>
+<meta name="description" content="RumahKas is a household budget site: track income and spending, plan monthly limits, grow savings goals, check the 50/30/20 rule and forecast the month.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231e5c46'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23fff'%3E%E2%8C%82%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span class="brand-name">RumahKas</span>
+      <span class="brand-tag">Household Budget</span>
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/planner" data-route="planner">Budget Planner</a>
+      <a href="#/goals" data-route="goals">Savings Goals</a>
+      <a href="#/rule" data-route="rule">50/30/20 Check</a>
+      <a href="#/forecast" data-route="forecast">Forecast</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>RumahKas</strong> — every rupiah has a job. Your figures stay in this browser: edits are saved to local storage on this device only, nothing is sent anywhere.</p>
+    <p class="sample-note">The figures shown are labelled sample data for the Hartono household, November 2026. Change anything — every total on every page is computed from the same data.</p>
+  </div>
+</footer>
+</body>
+</html>
